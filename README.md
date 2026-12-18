@@ -16,14 +16,30 @@ The on-chain values are computed from Algoros' own Bitcoin node and updated dail
 
 ## Install
 
-**Claude Code:** this adds the skill and the server address. Then run `/mcp`, choose `algoros` and sign in.
+**Claude app**
+
+1. Open Plugins, choose "Add" and enter this address as a marketplace: `https://github.com/dandonaczi/algocharts-skill`
+2. Install the `algoros` plugin.
+3. Open the installed plugin, go to "Connectors" and click "Connect" next to the `algoros` server.
+4. AlgoCharts opens in your browser. Sign in, tick what Claude is allowed to do and confirm.
+5. Start a new conversation and ask a question, for example one from the top of this page.
+
+The buttons may have slightly different names in your version of the app. The search on the Plugins page does not find
+Algoros until you have added the marketplace.
+
+**Claude Code**
+
+Run this, then enter `/mcp`, choose `algoros` and sign in.
 
 ```
 /plugin install algoros --marketplace dandonaczi/algocharts-skill
 ```
 
-**Claude app:** connect the Algoros server as described at https://algoros.ai/your-ai/. Then download `algocharts.skill`
-from the [releases](https://github.com/dandonaczi/algocharts-skill/releases) and add it where you manage your skills.
+**Only the skill, without the plugin**
+
+Connect the Algoros server as described at https://algoros.ai/your-ai/. Then download `algocharts.skill` from the
+[releases](https://github.com/dandonaczi/algocharts-skill/releases) and add it where you manage your skills. The same page
+explains how to connect ChatGPT and Cursor, which work without the skill.
 
 ## What is in here
 
