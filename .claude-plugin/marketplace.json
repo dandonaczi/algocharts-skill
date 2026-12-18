@@ -1,0 +1,12 @@
+{
+  "name": "algoros",
+  "description": "Plugins by Algoros for AlgoCharts.",
+  "owner": { "name": "Algoros", "url": "https://algoros.ai/" },
+  "plugins": [
+    {
+      "name": "algoros",
+      "source": "./",
+      "description": "Ask about Bitcoin on-chain metrics computed from Algoros' own node, and let Claude set up your open AlgoCharts chart."
+    }
+  ]
+}

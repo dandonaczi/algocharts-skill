@@ -1,0 +1,11 @@
+{
+  "name": "algoros",
+  "description": "Ask about Bitcoin on-chain metrics computed from Algoros' own node, and let Claude set up your open AlgoCharts chart.",
+  "version": "0.1.0",
+  "author": { "name": "Algoros", "url": "https://algoros.ai/" },
+  "homepage": "https://algoros.ai/your-ai/",
+  "repository": "https://github.com/dandonaczi/algocharts-skill",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://algoros.ai/privacy/",
+  "keywords": ["bitcoin", "on-chain", "charts", "mvrv", "sopr"]
+}

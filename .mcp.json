@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "algoros": {
+      "type": "http",
+      "url": "https://charts.algoros.ai/mcp"
+    }
+  }
+}
